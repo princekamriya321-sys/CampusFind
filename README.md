@@ -2,6 +2,8 @@
 
 A lost and found web app for the IIT (ISM) Dhanbad campus. Students can report items, add photos and browse listings in one place.
 
+**Live Demo:** https://campus-find-steel.vercel.app
+
 ## Features
 - User login and logout
 - Report items with title, category, location, description and photo
@@ -28,7 +30,7 @@ CampusFind/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone [https://github.com/princekamriya321-sys/CampusFind.git](https://github.com/princekamriya321-sys/CampusFind.git)
 cd CampusFind
 ```
 
